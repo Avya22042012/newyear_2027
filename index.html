@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#170b20">
+  <title>My First Special Year ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<body>
+
+
+
+<!-- WHOLE WEBSITE PASSWORD LOCK -->
+<div id="sitePasswordLock" class="site-password-lock">
+  <div class="site-lock-card">
+    <div class="site-lock-heart">♡</div>
+    <p class="site-lock-label">A PRIVATE LITTLE WORLD</p>
+
+    <h2>AAPNE MUJHE KYA BOL KER PERPOSE KIYA THA</h2>
+
+    <p class="site-lock-subtitle">
+      Enter the secret password to open our world ❤️
+    </p>
+
+    <form id="sitePasswordForm">
+      <input
+        type="password"
+        id="sitePasswordInput"
+        placeholder="Enter Password"
+        autocomplete="off"
+        required
+      >
+
+      <button type="submit">Unlock Our World ♡</button>
+    </form>
+
+    <p id="sitePasswordError" class="site-password-error"></p>
+    <div class="site-lock-footer">MADE WITH LOVE ♥</div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <div class="dream-world" aria-hidden="true">
+    <div class="sky-glow"></div>
+    <div class="moon-halo"></div>
+    <div class="moon"></div>
+    <div class="mountain-back"></div>
+    <div class="mountain-front"></div>
+    <div class="dream-lake"><div class="lake-light"></div></div>
+    <div class="garden-left">🌹　🌸　🌷</div>
+    <div class="garden-right">🌷　🌸　🌹</div>
+    <div id="starLayer" class="star-layer"></div>
+    <div id="fireflyLayer" class="firefly-layer"></div>
+    <div id="petalLayer" class="petal-layer"></div>
+    <div id="hearts-container" class="hearts-layer"></div>
+  </div>
+
+  <canvas id="fireworks"></canvas>
+
+  <nav class="navbar">
+    <a class="brand" href="#home">♡ <span>OUR STORY</span></a>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#gallery">Our Memories</a>
+      <a href="#promises">Promises</a>
+      <a href="#letter">Love Letter</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">A LITTLE WORLD MADE FOR YOU</p>
+        <h1>My First <span>Special Year</span></h1>
+        <p class="hero-script">Every love story is beautiful, but ours is my favourite.</p>
+        <p class="hero-description">
+          A little place for our memories, our silly moments, our promises,
+          and all the love that words can never fully explain.
+        </p>
+        <a class="primary-btn" href="#gallery">Explore Our World <span>♡</span></a>
+        <div class="hero-bottom">MADE WITH ALL MY HEART · JUST FOR YOU</div>
+      </div>
+      <div class="hero-decoration">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-heart">♥</div>
+        <span class="deco deco-one">✧</span>
+        <span class="deco deco-two">♡</span>
+        <span class="deco deco-three">✦</span>
+      </div>
+    </section>
+
+    <section class="section intro-section">
+      <div class="section-heading">
+        <p class="eyebrow">JUST YOU & ME</p>
+        <h2>In a world full of people, <em>I found you.</em></h2>
+        <p>And somehow, ordinary moments became my favourite memories.</p>
+      </div>
+      <div class="intro-card glass-card">
+        <span class="quote-mark">“</span>
+        <p>
+          I don't need a perfect world. I just need those little moments
+          where I can laugh with you, talk to you about absolutely nothing,
+          and feel that everything is a little better because you're there.
+        </p>
+        <span class="quote-signature">Forever yours ♡</span>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading">
+        <p class="eyebrow">OUR LITTLE TIME CAPSULE</p>
+        <h2>Moments I want to <em>keep forever</em></h2>
+        <p>Every picture has a memory. Every memory has a piece of my heart.</p>
+      </div>
+
+      <div class="gallery-card glass-card">
+        <div class="photo-frame">
+          <img id="mainPhoto" src="PHOTO1.jpg" alt="Our special memory">
+          <div class="photo-overlay"><span>♡ A MEMORY TO KEEP ♡</span></div>
+        </div>
+        <div class="gallery-info">
+          <div>
+            <p class="photo-label">OUR MEMORY</p>
+            <h3 id="photoCaption">A moment close to my heart</h3>
+          </div>
+          <span id="photoNumber">01 / 131</span>
+        </div>
+        <div class="progress-track"><div id="progressFill"></div></div>
+        <div class="gallery-controls">
+          <button id="previousPhoto" class="circle-btn" aria-label="Previous photo">❮</button>
+          <button id="slideshowButton" class="slide-btn">▶ Start Slideshow</button>
+          <button id="nextPhoto" class="circle-btn" aria-label="Next photo">❯</button>
+        </div>
+        <p class="gallery-note">131 little pieces of a story that means everything to me.</p>
+      </div>
+    </section>
+
+    <section class="section promises-section" id="promises">
+      <div class="section-heading">
+        <p class="eyebrow">FROM THE BOTTOM OF MY HEART</p>
+        <h2>My little <em>promises to you</em></h2>
+        <p>Not just pretty words. Things I truly want to keep doing.</p>
+      </div>
+      <div class="promise-grid">
+        <article class="promise-card glass-card">
+          <span>🌷</span><h3>I'll Listen</h3>
+          <p>Even on the days when you don't know how to explain what's going on, I'll try to understand.</p>
+        </article>
+        <article class="promise-card glass-card">
+          <span>🌙</span><h3>I'll Stay</h3>
+          <p>Not only when everything is easy, but also when life feels confusing and difficult.</p>
+        </article>
+        <article class="promise-card glass-card">
+          <span>🦋</span><h3>I'll Appreciate You</h3>
+          <p>I'll never want you to feel that the little things you do go unnoticed.</p>
+        </article>
+        <article class="promise-card glass-card">
+          <span>💗</span><h3>I'll Choose Us</h3>
+          <p>I'll keep choosing honesty, patience, respect and the happiness we build together.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="section-heading">
+        <p class="eyebrow">SOMETHING I WROTE JUST FOR YOU</p>
+        <h2>A letter from <em>my heart</em></h2>
+        <p>Some feelings deserve a quiet moment and a little privacy.</p>
+      </div>
+
+      <div class="letter-gate glass-card">
+        <div class="envelope-icon">💌</div>
+        <h3>A little letter, only for you</h3>
+        <p>There's something I want you to read. Enter our special code to open it.</p>
+        <button id="openPassword" class="primary-btn">Open My Letter ♡</button>
+
+        <div id="passwordBox" class="password-box" hidden>
+          <label for="lovePasswordInput">OUR LOVE NAME</label>
+          <input id="lovePasswordInput" type="password" placeholder="enter ower love code in smoll leterrs" autocomplete="off">
+          <p id="passwordError" class="error-message" aria-live="polite"></p>
+          <button id="unlockButton" class="primary-btn">Unlock My Letter ♡</button>
+        </div>
+      </div>
+
+      <article id="loveLetter" class="love-letter glass-card" hidden>
+        <div class="letter-top">♡ A LETTER FOR MY FAVOURITE PERSON ♡</div>
+        <h2>To the one who makes my world softer...</h2>
+        <div class="letter-body">
+          <p>My love,</p>
+          <p>
+            I don't really know where to begin, because whenever I try to put
+            my feelings for you into words, I feel like words are simply not
+            enough. There is so much I want to tell you, so many little things
+            I want you to know, and so many feelings that I probably don't
+            express as often as I should.
+          </p>
+          <p>
+            First of all, thank you. Thank you for being a part of my life.
+            Thank you for the smiles, the conversations, the silly moments,
+            the little arguments, the random talks and even those ordinary
+            days that somehow become special just because you're in them.
+            Maybe you don't realise it, but you have become such an important
+            part of my everyday thoughts.
+          </p>
+          <p>
+            I love the little things about us. The way a simple message can
+            change my mood, the way I sometimes smile at my phone without
+            even noticing, and the way a normal day can suddenly feel
+            beautiful after talking to you. These things may look small from
+            the outside, but to me they mean a lot.
+          </p>
+          <p>
+            I know we are not perfect. We may misunderstand each other
+            sometimes. There may be days when one of us is upset, quiet,
+            stubborn or unable to explain what is wrong. But I don't want us
+            to give up on understanding each other. I want us to learn, grow,
+            talk honestly and become better together. I don't expect every
+            day to be a fairytale. I just want something real, something
+            where we both feel heard, respected and loved.
+          </p>
+          <p>
+            If I ever make a mistake, I hope I have the courage to accept it
+            and make things right. If you are having a difficult day, I hope
+            I can be someone you feel comfortable talking to. And when life
+            gets busy, I hope we never forget to make time for the little
+            things that brought us close in the first place.
+          </p>
+          <p>
+            I want to celebrate your happiness, support your dreams and be
+            proud of every step you take. I want to see you succeed, smile
+            freely and feel confident about the person you are becoming.
+            Your dreams matter. Your feelings matter. And you matter to me
+            more than I can explain in one letter.
+          </p>
+          <p>
+            As we step into another year, I don't have a promise that
+            everything will always be easy. But I do have a promise that
+            I'll keep trying. I'll try to understand you better, appreciate
+            you more, communicate honestly and never take the beautiful
+            moments we share for granted.
+          </p>
+          <p>
+            If someday you look back at this letter, I hope it reminds you
+            of one simple thing: you are loved. Not because everything is
+            perfect, not because every day is easy, but because you are you.
+            And that is already something very special to me.
+          </p>
+          <p>
+            I wish I could save every happy moment in a little glass jar
+            so that whenever life feels difficult, we could open it and
+            remember how much beauty we have shared. Until then, I'll keep
+            collecting those moments with you, one day at a time.
+          </p>
+          <p>
+            Thank you for being my favourite notification, my unexpected
+            smile and one of the sweetest parts of my life. I hope this new
+            year brings you peace, confidence, laughter and everything your
+            heart has been quietly wishing for.
+          </p>
+          <p>
+            Happy New Year, my love. ❤️ I love you, more than I can explain.
+            Always yours. ♡
+          </p>
+        </div>
+        <div class="letter-footer">WITH ALL MY LOVE <span>♥</span></div>
+      </article>
+    </section>
+
+    <section class="section surprise-section">
+      <div class="surprise-card glass-card">
+        <div class="surprise-stars">✦　♡　✧</div>
+        <p class="eyebrow">ONE LAST LITTLE THING</p>
+        <h2>Ready for a <em>little surprise?</em></h2>
+        <p>Because you deserve a little extra magic today.</p>
+        <button id="surpriseButton" class="primary-btn">Make a Wish ✨</button>
+        <p id="surpriseMessage" class="surprise-message" hidden>
+          If I could make one wish, it would be to see you smile a thousand
+          times more. Here's to more memories, more laughter and more us. ❤️
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with endless love <span>♥</span></p>
+    <small>OUR STORY · OUR MEMORIES · OUR LITTLE FOREVER</small>
+  </footer>
+
+  <div id="alreadyOpenPopup" class="popup" hidden>
+    <div class="popup-card glass-card">
+      <div class="popup-heart">💗</div>
+      <h3>Already Open!</h3>
+      <p>Your special letter is already open. Go ahead and read it again, my love.</p>
+      <button id="closePopup" class="primary-btn">Okay, My Love ♡</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- NEW YEAR WELCOME POPUP -->
+<div id="newYearPopup" class="new-year-popup">
+  <div class="new-year-card">
+    <div class="new-year-sparkles">✨ 🎆 ✨</div>
+    <div class="new-year-heart">❤️</div>
+    <p class="new-year-small">A SPECIAL WISH FOR YOU</p>
+    <h2>Happy New Year</h2>
+    <h1>Meri Patniii Jii ❤️ 😘😘..</h1>
+    <p class="new-year-message">
+      May our love keep growing with every new year. Forever together! 💕
+    </p>
+    <button id="closeNewYearPopup">Thank You, My Love ❤️</button>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
