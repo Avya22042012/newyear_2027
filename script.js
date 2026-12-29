@@ -36,7 +36,7 @@ function showPhoto(number) {
   if (currentPhoto > TOTAL_PHOTOS) currentPhoto = 1;
   if (currentPhoto < 1) currentPhoto = TOTAL_PHOTOS;
 
-  const imagePath = `PHOTO${currentPhoto}.jpg`;
+  const imagePath = `photo${currentPhoto}.jpg`;
 
   mainPhoto.classList.add("changing");
 
@@ -50,7 +50,7 @@ function showPhoto(number) {
 
   newImage.onerror = () => {
     mainPhoto.classList.remove("changing");
-    photoCaption.textContent = `Please check PHOTO${currentPhoto}.jpg`;
+    photoCaption.textContent = `Please check photo${currentPhoto}.jpg`;
   };
 
   newImage.src = imagePath;
